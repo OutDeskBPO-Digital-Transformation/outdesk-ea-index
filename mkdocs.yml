@@ -1,0 +1,15 @@
+site_name: OutdeskBPO Enterprise Architecture Index
+site_description: Central Navigation Index for OutdeskBPO Architecture Documentation
+docs_dir: .
+
+theme:
+  name: material
+
+exclude_docs: |
+  mkdocs.yml
+  .git/
+  .gitignore
+  site/
+
+nav:
+  - Architecture Index: README.md
