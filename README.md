@@ -21,26 +21,26 @@ Access to each repository is managed via GitHub Teams based on your role. If a l
 
 ### 1. Strategy, Governance & Enterprise Architecture (`outdesk-ea-strategy-governance`)
 *Access: Enterprise Architects, Management*
-- [Architecture Vision & Business Goals](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-ea-strategy-governance/blob/main/01-enterprise-strategy/business-goals.md)
-- [Transformation Objectives & Roadmap](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-ea-strategy-governance/blob/main/01-enterprise-strategy/transformation-roadmap.md)
-- [Enterprise Architecture Definition (ADD)](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-ea-strategy-governance/blob/main/02-enterprise-architecture/architecture-definition.md)
-- [Business Architecture (`ODG-BA-002`)](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-ea-strategy-governance/blob/main/02-enterprise-architecture/business-architecture.md)
-- [Engagement & Governance / ADR Register](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-ea-strategy-governance/blob/main/08-governance/architecture-review-process.md)
+- [Architecture Vision & Business Goals](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-ea-strategy-governance/blob/main/docs/01-enterprise-strategy/business-goals.md)
+- [Transformation Objectives & Roadmap](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-ea-strategy-governance/blob/main/docs/01-enterprise-strategy/transformation-roadmap.md)
+- [Enterprise Architecture Definition (ADD)](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-ea-strategy-governance/blob/main/docs/02-enterprise-architecture/architecture-definition.md)
+- [Business Architecture (`ODG-BA-002`)](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-ea-strategy-governance/blob/main/docs/02-enterprise-architecture/business-architecture.md)
+- [Engagement & Governance / ADR Register](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-ea-strategy-governance/blob/main/docs/08-governance/architecture-review-process.md)
 
 ### 2. Engineering, Solutions, Data & Infrastructure (`outdesk-engineering-docs`)
 *Access: Enterprise Architects, Internal Devs / QA / BA*
-- [Solution Architectures](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-engineering-docs/tree/main/03-solution-architecture)
-- [Data & AI Architecture](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-engineering-docs/tree/main/05-data-and-ai)
-- [Technology, API, Database & Security Standards](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-engineering-docs/tree/main/06-technology-standards)
-- [Infrastructure, Endpoints & Operations](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-engineering-docs/tree/main/07-infrastructure-and-operations)
-- [Templates](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-engineering-docs/tree/main/10-templates)
+- [Solution Architectures](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-engineering-docs/tree/main/docs/03-solution-architecture)
+- [Data & AI Architecture](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-engineering-docs/tree/main/docs/05-data-and-ai)
+- [Technology, API, Database & Security Standards](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-engineering-docs/tree/main/docs/06-technology-standards)
+- [Infrastructure, Endpoints & Operations](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-engineering-docs/tree/main/docs/07-infrastructure-and-operations)
+- [Templates](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-engineering-docs/tree/main/docs/10-templates)
 
 ### 3. Integration Architecture (`outdesk-integration-docs`)
 *Access: Enterprise Architects, Internal & External Devs / QA / BA*
-- [Interface Catalogue (Touchpoint Register)](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-integration-docs/blob/main/interface-catalogue.md)
-- [Integration Standards](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-integration-docs/blob/main/integration-standards.md)
-- [Integration Hub](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-integration-docs/blob/main/integration-hub/README.md)
-- [NetSuite Integrations](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-integration-docs/tree/main/netsuite)
+- [Interface Catalogue (Touchpoint Register)](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-integration-docs/blob/main/docs/interface-catalogue.md)
+- [Integration Standards](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-integration-docs/blob/main/docs/integration-standards.md)
+- [Integration Hub](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-integration-docs/blob/main/docs/integration-hub/README.md)
+- [NetSuite Integrations](https://github.com/OutDeskBPO-Digital-Transformation/outdesk-integration-docs/tree/main/docs/netsuite)
 
 ### 4. Public Partner APIs (`outdesk-public-docs`)
 *Access: Public / External Partners*
