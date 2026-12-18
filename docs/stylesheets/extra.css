@@ -1,0 +1,110 @@
+/* Hero Banner */
+.ea-hero {
+  background: linear-gradient(135deg, #3f51b5 0%, #1e293b 65%, #0f766e 100%);
+  color: #ffffff;
+  padding: 2.5rem 2.25rem;
+  border-radius: 1rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.18);
+}
+
+.ea-hero__eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 0.9rem;
+}
+
+.ea-hero h1 {
+  color: #ffffff !important;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 0.6rem 0;
+  line-height: 1.2;
+}
+
+.ea-hero p {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 1rem;
+  max-width: 62ch;
+  margin: 0 0 1.4rem 0;
+}
+
+.ea-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.ea-hero__actions .md-button {
+  border-radius: 0.5rem;
+  font-size: 0.82rem;
+  padding: 0.5rem 1rem;
+}
+
+.ea-hero__actions .md-button--primary {
+  background-color: #14b8a6;
+  border-color: #14b8a6;
+  color: #0f172a;
+}
+
+.ea-hero__actions .md-button--primary:hover {
+  background-color: #2dd4bf;
+  border-color: #2dd4bf;
+}
+
+.ea-hero__actions .md-button--secondary {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.ea-hero__actions .md-button--secondary:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: #ffffff;
+}
+
+/* Grid Cards Polish */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li {
+  border-radius: 0.85rem;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ol > li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.1);
+  border-color: var(--md-accent-fg-color);
+}
+
+/* Visibility Badges */
+.ea-badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  vertical-align: middle;
+}
+
+.ea-badge--private {
+  background: rgba(99, 102, 241, 0.14);
+  color: #6366f1;
+}
+
+.ea-badge--public {
+  background: rgba(20, 184, 166, 0.16);
+  color: #0d9488;
+}
+
+/* Clean Table Polish */
+.md-typeset table:not([class]) {
+  border-radius: 0.6rem;
+  overflow: hidden;
+}
