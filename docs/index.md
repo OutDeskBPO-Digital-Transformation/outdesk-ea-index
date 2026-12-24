@@ -70,6 +70,7 @@
     *Organization Model · Business Capabilities · Business Processes · Value Streams*
 
     - [Business Architecture (`ODG-BA-002`)](outdeskbpo-strategy-governance-ea/02-enterprise-architecture/business-architecture.md)
+    - [Global Capability & Shared Services Blueprint v2.0 (`D01–D21`, `X01–X64`)](outdeskbpo-strategy-governance-ea/02-enterprise-architecture/global-business-capability-matrix.md)
     - [Architecture Definition (ADD)](outdeskbpo-strategy-governance-ea/02-enterprise-architecture/architecture-definition.md)
 
 -   :material-database-outline:{ .lg .middle } **03. Information & Data Architecture**
@@ -90,6 +91,7 @@
     *Application Portfolio · Application Ownership · Application Interactions · Application Lifecycle*
 
     - [Application Architecture](outdeskbpo-strategy-governance-ea/02-enterprise-architecture/application-architecture.md)
+    - [Domain & Shared Service Architecture](outdeskbpo-strategy-governance-ea/02-enterprise-architecture/domain-service-architecture.md)
     - Solutions: [AutoPulse](outdeskbpo-engineering-docs/03-solution-architecture/autopulse/README.md) · [CarChief](outdeskbpo-engineering-docs/03-solution-architecture/carchief/README.md) · [VanGuard](outdeskbpo-engineering-docs/03-solution-architecture/vanguard/README.md) · [Customer Portal](outdeskbpo-engineering-docs/03-solution-architecture/customer-portal/README.md) · [CC Public Portal](outdeskbpo-engineering-docs/03-solution-architecture/cc-public-portal/README.md) · [Background Worker](outdeskbpo-engineering-docs/03-solution-architecture/background-worker/README.md) · [VBMS](outdeskbpo-engineering-docs/03-solution-architecture/vbms/README.md) · [Logistics](outdeskbpo-engineering-docs/03-solution-architecture/logistics-platform/README.md)
 
 -   :material-transit-connection-variant:{ .lg .middle } **05. Integration Architecture**
